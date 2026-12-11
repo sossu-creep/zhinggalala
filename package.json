@@ -1,14 +1,14 @@
-
 {
-  "name": "zhinggalala",
+  "name": "zhinggalala-music-bot",
   "version": "1.0.0",
-  "description": "A goofy Discord music bot",
+  "description": "High-quality 24/7 Discord music bot powered by Lavalink v4",
   "main": "index.js",
   "scripts": {
     "start": "node index.js"
   },
   "dependencies": {
-    "discord.js": "^14.19.3",
-    "dotenv": "^16.4.7"
+    "discord.js": "^14.28.1",
+    "dotenv": "^16.4.7",
+    "lavalink-client": "^2.9.0"
   }
 }
